@@ -18,7 +18,8 @@ import os
 # The entry is a single line: a falsifiable claim with a deadline,
 # a named technology, a production milestone counted in named
 # providers, and a hard ceiling on publicly reported volume.
-# Nothing else is printed, ever.
+# Nothing else is printed, ever. Both proxies stay observable:
+# named providers can be counted, reported volume can be checked.
 LINE = (
     "By end of 2027, at least three named AI API providers will "
     "accept per-call Lightning payments from agents in production, "
